@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Kerim Çoklar ile iletişim formu, e-posta ve harita." />
+    <title>İletişim | Kerim Çoklar</title>
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="vendor/bootstrap-icons/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <header class="header">
+      <div class="container header-ic">
+        <a href="index.html" class="logo">Kerim Çoklar</a>
+        <button class="menu-btn" id="menu-btn" aria-label="Menü"><i class="bi bi-list"></i></button>
+        <nav class="navbar" id="navbar">
+          <a href="index.html">Ana Sayfa</a>
+          <a href="hakkimda.html">Hakkımda</a>
+          <a href="projelerim.html">Projelerim</a>
+          <a href="iletisim.html" class="aktif">İletişim</a>
+          <a href="belgeler/Kerim_Coklar_Ozgecmis.pdf" class="cv" download>Özgeçmiş</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="sayfa-basligi container">
+        <h1>İletişim</h1>
+        <p>Formu doldurabilir ya da bana e-posta atabilirsiniz.</p>
+      </div>
+
+      <section class="section container iletisim">
+        <ul class="bilgi">
+          <li>
+            <i class="bi bi-envelope"></i>
+            <div>
+              <small>E-posta</small>
+              <a href="mailto:kerim.ramicevic@gmail.com">kerim.ramicevic@gmail.com</a>
+            </div>
+          </li>
+          <li>
+            <i class="bi bi-linkedin"></i>
+            <div>
+              <small>LinkedIn</small>
+              <a href="https://www.linkedin.com/in/kerim-%C3%A7oklar-792649299" target="_blank" rel="noopener">Profilim</a>
+            </div>
+          </li>
+          <li>
+            <i class="bi bi-geo-alt"></i>
+            <div>
+              <small>Konum</small>
+              <span>İstanbul, Bayrampaşa</span>
+            </div>
+          </li>
+        </ul>
+
+        <form action="https://formsubmit.co/kerim.ramicevic@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="Portfolyo sitesinden yeni mesaj" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="text" name="_honey" class="gizli" />
+
+          <label for="ad">Adınız soyadınız</label>
+          <input type="text" id="ad" name="ad" required />
+
+          <label for="eposta">E-posta adresiniz</label>
+          <input type="email" id="eposta" name="email" required />
+
+          <label for="konu">Konu</label>
+          <input type="text" id="konu" name="konu" required />
+
+          <label for="mesaj">Mesajınız</label>
+          <textarea id="mesaj" name="mesaj" required></textarea>
+
+          <button type="submit" class="btn btn-dolu"><i class="bi bi-send"></i>Gönder</button>
+          <p class="not">Mesajınız e-posta adresime gelir.</p>
+        </form>
+      </section>
+
+      <section class="section container harita">
+        <h2>Konum</h2>
+        <iframe
+          src="https://maps.google.com/maps?q=Bayrampa%C5%9Fa%2C%20%C4%B0stanbul&amp;z=13&amp;output=embed"
+          title="Bayrampaşa, İstanbul haritası"
+          loading="lazy"
+        ></iframe>
+        <p>Bayrampaşa, İstanbul</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="ikonlar">
+          <a href="https://www.linkedin.com/in/kerim-%C3%A7oklar-792649299" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="mailto:kerim.ramicevic@gmail.com" aria-label="E-posta"><i class="bi bi-envelope"></i></a>
+        </div>
+        <p>&copy; 2026 Kerim Çoklar</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
